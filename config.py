@@ -23,14 +23,14 @@ COUNTRIES = {
 
 
 STATIONS = [
-    # {
-    #     "country": "AT",
-    #     "eoi": "AT0ILL1",
-    #     "name": "Illmitz",
-    #     "file_id": "SPO.10.ILL1.64670.6001.2",
-    #     "latitude": 47.76972,
-    #     "longitude": 16.76583,
-    # },
+    {
+        "country": "AT",
+        "eoi": "AT0ILL1",
+        "name": "Illmitz",
+        "file_id": "SPO.10.ILL1.64670.6001.2",
+        "latitude": 47.76972,
+        "longitude": 16.76583,
+    },
     {
         "country": "CZ",
         "eoi": "CZ0JKOS",
@@ -39,22 +39,22 @@ STATIONS = [
         "latitude": 49.57339,
         "longitude": 15.08028,
     },
-    # {
-    #     "country": "DE",
-    #     "eoi": "DEUB005",
-    #     "name": "Waldhof",
-    #     "file_id": "SPO.DE_DEUB005_PM2_dataGroup1",
-    #     "latitude": 52.80088,
-    #     "longitude": 10.75613,
-    # },
-    # {
-    #     "country": "PL",
-    #     "eoi": "PL0150A",
-    #     "name": "Borsukowizna",
-    #     "file_id": "SPO_PL0150A_6001_001",
-    #     "latitude": 53.21549,
-    #     "longitude": 23.64215,
-    # },
+    {
+        "country": "DE",
+        "eoi": "DEUB005",
+        "name": "Waldhof",
+        "file_id": "SPO.DE_DEUB005_PM2_dataGroup1",
+        "latitude": 52.80088,
+        "longitude": 10.75613,
+    },
+    {
+        "country": "PL",
+        "eoi": "PL0150A",
+        "name": "Borsukowizna",
+        "file_id": "SPO_PL0150A_6001_001",
+        "latitude": 53.21549,
+        "longitude": 23.64215,
+    },
 ]
 
 
@@ -78,6 +78,6 @@ EEA_PARQUET_API_URL = (
     "https://eeadmz1-downloads-api-appservice.azurewebsites.net/ParquetFile/urls"
 )
 
-ERA5_YEARS = [ "2021"]
+ERA5_YEARS = ["2020", "2021"]
 BBOX_NWE_S = [55.0, 8.0, 47.0, 25.0]
 ERA5_DATASET = "reanalysis-era5-single-levels"
